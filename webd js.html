@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h2 {
+            color: #333;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #fff;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ccc;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Employees with Salary Greater Than 50000</h2>
+<table id="employeeTable">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Salary</th>
+            <th>Department</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Employee rows will be added here by JavaScript -->
+    </tbody>
+</table>
+
+<script>
+    // Array of employee objects
+    const employees = [
+        { id: 101, name: "Alice", salary: 60000, department: "HR" },
+        { id: 102, name: "Bob", salary: 45000, department: "IT" },
+        { id: 103, name: "Charlie", salary: 70000, department: "Finance" },
+        { id: 104, name: "David", salary: 30000, department: "Marketing" },
+        { id: 105, name: "Eva", salary: 55000, department: "IT" }
+    ];
+
+    // Function to display employees with salary > 50000
+    function displayHighSalaryEmployees(empList) {
+        const tableBody = document.querySelector("#employeeTable tbody");
+        tableBody.innerHTML = ""; // Clear existing rows
+
+        empList.forEach(emp => {
+            if (emp.salary > 50000) {
+                const row = document.createElement("tr");
+                row.innerHTML = `
+                    <td>${emp.id}</td>
+                    <td>${emp.name}</td>
+                    <td>${emp.salary}</td>
+                    <td>${emp.department}</td>
+                `;
+                tableBody.appendChild(row);
+            }
+        });
+    }
+
+    // Call the function to display the employees
+    displayHighSalaryEmployees(employees);
+</script>
+
+</body>
+</html>
