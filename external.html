@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Largest Number Finder</title>
+
+<style>
+body{
+text-align:center;
+font-family:Arial;
+margin-top:50px;
+}
+
+input{
+padding:8px;
+margin:5px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Largest Number Finder</h2>
+
+<input type="number" id="n1" placeholder="Number 1"><br>
+<input type="number" id="n2" placeholder="Number 2"><br>
+<input type="number" id="n3" placeholder="Number 3"><br>
+<input type="number" id="n4" placeholder="Number 4"><br>
+<input type="number" id="n5" placeholder="Number 5"><br>
+
+<button onclick="largest()">Find Largest</button>
+
+<h3 id="answer"></h3>
+
+<script>
+
+function largest(){
+
+let a=Number(document.getElementById("n1").value);
+let b=Number(document.getElementById("n2").value);
+let c=Number(document.getElementById("n3").value);
+let d=Number(document.getElementById("n4").value);
+let e=Number(document.getElementById("n5").value);
+
+let max=a;
+
+if(b>max) max=b;
+if(c>max) max=c;
+if(d>max) max=d;
+if(e>max) max=e;
+
+document.getElementById("answer").innerHTML=
+"Largest Number = " + max;
+
+}
+
+</script>
+
+</body>
+</html>
