@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //function: block of code , used or defined to perform specific program
+        //Types of Functions
+       // normal function: with parameter ,without para and default parameters
+
+
+       // normal function without parameters.. 
+   
+       function demo(){
+        console.log("hello JS");
+       }
+          demo(); //function calling
+
+          //normal function with parameters
+
+          
+          //default parameters
+
+          function add(a,b=10){
+            console.log("Addition is "+ (a+b));
+
+          }
+
+          add(123,);
+
+          //synchronous 
+          //Synchronous (sync) operations run sequentially, blocking further execution until a task completes, providing immediate consistency. Asynchronous (async) operations run concurrently or non-blockingly, allowing other tasks to proceed while waiting for a response, boosting efficiency and scalability in I/O-heavy applications.
+
+          function cal(){
+            function add(a,b){
+                console.log(a+b);
+            }
+
+            function mul(x,y){
+                console.log(x*y);
+
+
+            }
+
+            function sub(p,q){
+                console.log(p-q);
+            }
+
+            mul(3,6);
+            sub(9,8);
+            add(3,6);
+        }
+
+        cal();
+
+        //anonymous function
+
+
+        let msg=function(){
+            console.log("hello abes");
+            //console.log(type of(msg));
+        }
+     msg();
+     //short code for above function i.e. arrow function 
+     let msg1=()=>console.log("hello abessss ec");
+     msg1();
+    
+
+     //arrow function using multiple lines
+
+     let msg2=(a,b)=>{
+        var num1=a;
+        var num2=b;
+        var res=num1/num2;
+        console.log("result is " +res);
+
+     }
+
+     msg2(10,20);
+
+     //IIFE:
+
+     (function(){
+        console.log("hello world");
+
+     })();
+     //short code for above function
+     (msg=>console.log("hello"))();
+    </script>
+</body>
+</html>
