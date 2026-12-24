@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // conditional statement: used to perform different actions based on different conditions, controlling the flow of execution in a program
+        
+        //if condition...
+
+        //age validation for vote casting
+
+        let age=23;
+        if(age>=18){
+            console.log(age + "is a valid age of vote casting!");
+        }
+
+        //if.... else...
+        let myage=20;
+
+        if(age<18){
+            console.log("not valid age");
+        }
+
+        else{
+            console.log("valid age");
+        }
+
+        //switch...
+         
+        let grade='p';
+
+        switch(grade){
+            case 'A':result="First Division";
+            break;
+
+             case 'B':result="second Division";
+            break;
+
+            
+             case 'C':result="Third Division";
+            break;
+
+            default: result="fail";
+         } 
+
+         console.log(result);       
+
+         //if else if else .....
+
+         let marks=65;
+
+         if(marks>=60){
+            console.log("First Grade");
+            else if(marks<60 && marks>=40) {
+                console.log("second grade");
+            }
+            else if(marks<60 && marks>=40) {
+                console.log("second grade");
+            }
+
+            else if(marks<40 && marks>=33) {
+                console.log("Third grade");
+            }
+
+            else{
+                console.log("Fail");
+            }
+                
+         }
+    </script>
+</body>
+</html>
